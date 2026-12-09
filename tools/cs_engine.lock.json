@@ -1,0 +1,17 @@
+{
+  "repository": "JoooaoooDVD/cs-engine",
+  "tag": "cs-engine-latest",
+  "commit": "66059d8278f6faa691da21f2709888907b8a09bc",
+  "release_id": 433606544,
+  "files": {
+    "BUILD.json": "40085964913ed58cd5a887f08261ef6a41ca9b572e67177ce78fed5ebdeb9439",
+    "cs-native-mods.json": "d6302ee0d3cb4992ad99339ee5927140fa5ab5650d6c05266ba85f0abb7015c4",
+    "engine-data.zip": "26a9f29f927aa061256537e0b49c893606898ab0e14b05d5cd5bf6ce757288eb",
+    "libcs_e4mc-arm64-v8a.so": "de6a6b37aab232067c943d91a535627ccb1e1a1b3dca4935da53b97b2c216f20",
+    "libcs_engine-arm64-v8a.so": "ef59c3b4590c169f4ca2f3d76d650d64e6ba5f0a44a899727289fb688573dbe7",
+    "LICENSE.txt": "b4b374ae9d0f2d8f7be35c6783e41327431da3b5662605da9ba31493630621df",
+    "SHA256SUMS.txt": "7d7808b713014d4ca1fe440743f5ab57f114ee91ca64196f88d5b2034365d533",
+    "THIRD_PARTY_NOTICES.md": "b9885ebb5a572b9c7b478a279578db58f456c259fb60a5a83eda5c264059db78"
+  },
+  "engine_version": "2.0.0"
+}

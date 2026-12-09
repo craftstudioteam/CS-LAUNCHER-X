@@ -1,0 +1,36 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+captures/
+.kotlin/
+.natives-work/
+natives-out/
+natives-dl/
+app/src/main/assets/bundled/
+
+# CS Engine (fetched at build time by tools/fetch_cs_engine.sh, checksum-verified)
+.cs-engine-dl/
+app/src/main/jniLibs/*/libcs_engine.so
+app/src/main/assets/horizon/
+
+# Stale Starling outputs stay ignored; fetch_cs_engine.sh removes them before packaging
+.starling-prepare-dl/
+app/src/main/assets/prepare-kit.zip
+app/src/main/jniLibs/*/libstarling_java.so
+app/src/main/jniLibs/*/libstarling_javac.so
+
+# Secrets and private local configuration must never enter source history.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*-credentials.*

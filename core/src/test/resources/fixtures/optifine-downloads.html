@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>OptiFine Downloads</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" href='images/of16r.png' />
+    <meta name="description" content="OptiFine - Minecraft performance tuning and advanced graphics" />
+    <meta name="keywords" content="optifine, minecraft, fps, lag, antialiasing, hd textures" />
+<style type="text/css">
+      @font-face {
+        font-family: 'Roboto';
+        font-weight: normal;
+        font-style: normal;
+        src: local('Roboto'), local('Roboto-Regular'), url('template/fonts/Roboto-Regular.woff') format('woff');
+      }
+      @font-face {
+        font-family: 'Roboto';
+        font-weight: bold;
+        font-style: normal;
+        src: url('template/fonts/Roboto-Bold.woff') format('woff');
+        src: local('Roboto Bold'), local('Roboto-Bold'), url('template/fonts/Roboto-Bold.woff') format('woff');        
+      }
+      @font-face {
+        font-family: 'Oswald';
+        font-weight: normal;
+        font-style: normal;
+        src: url('template/fonts/Oswald-Regular.woff') format('woff');
+      }
+      @font-face {
+        font-family: 'Oswald';
+        font-weight: bold;
+        font-style: normal;
+        src: url('template/fonts/Oswald-Medium.woff') format('woff');
+      }
+      body {
+        font-family:'Roboto', arial, helvetica, sans-serif;
+        font-weight: normal;
+        font-style: normal;
+        font-size: medium;
+        background-image:url('images/snow64b.gif');
+      }
+      A {
+        color: #5168CF; 
+        text-decoration: none; 
+      }    
+      h2 {
+        margin-bottom: 0.3em
+      }
+      .tableRoot {
+        margin: 0 auto; 
+        min-width: 850px; 
+        background-color: white; 
+        box-shadow: 0px 0px 20px #CCCCCC;
+        border: 0px solid #808080;
+        /* Use border-spacing instead of border-collapse, otherwise IE doesn't show the shadow */
+        border-spacing:0;
+      }
+      .header {
+        background-color: #313E7C;
+        padding-bottom: 0.32em;
+      }
+      .headerTitle {
+        font-family:'Oswald', arial, helvetica, sans-serif;
+        font-size:300%; 
+        font-weight:bold; 
+        padding-left: 20px;
+        padding-right: 40px;
+        line-height: 1.3em;
+      }
+      .headerTitle A {
+        color: #F0F3FF; 
+        text-decoration: none;
+      }
+      .headerNav {
+        text-align: left; 
+        background-color: #313E7C;
+        border-width: 0px;
+        margin-left: 0px
+      }
+      .headerNav A {
+        color: #F0F3FF; 
+        text-decoration: none;
+        padding-left: 1em;
+        padding-right: 1em;
+        padding-top: 0.3em;
+        padding-bottom: 0.3em;
+      }
+      .headerNav A:hover {
+        background-color: #6974A3;
+        transition: .25s;
+        text-decoration: none;
+      }
+      .content {
+        padding: 18px;
+        padding-top: 10px; 
+        text-align: left; 
+        text-indent: 0px; 
+        margin: 10px;
+      }
+      .content A:hover {
+      }
+      .footer {
+        font-size:small; 
+        text-align: right;  
+        background-color: #313E7C; 
+        padding-left: 0.3em;
+        padding-right: 0.3em;
+        padding-top: 0.5em;
+        padding-bottom: 0.5em;
+      }
+      .footerIcon {
+      }
+      .footerIcon IMG {
+        margin-bottom: -0.3em;
+        margin-right: 0.7em;
+        width: 1.2em;
+        height: 1.2em;
+      }
+      .footerText A {
+        text-decoration: none;
+        padding-left: 0.7em; 
+        padding-right: 0.7em;
+        padding-top: 0.2em;
+        padding-bottom: 0.2em;
+        color: #F0F3FF;
+      }
+      .footerText A:hover {
+        text-decoration: none;
+        background-color: #6974A3;
+        transition: .25s;
+        color: #F0F3FF;
+      }
+      .downloads {
+        width: 100%
+      }
+      .spoilerLink {
+        line-height: 200%;
+      }
+      .showAll {
+        text-align: center;
+        margin-top: 2em;
+      }
+      .downloadTable {
+        border-collapse: collapse;
+        width: auto;
+        line-height: 200%;
+      }
+      .downloadLine {
+      }
+      /* Columns */
+      .downloadLine .colFile {
+        width: 270px;
+        padding-left: 10px;
+      }
+      .downloadLine .colDownload A,
+      .downloadButton A {
+        width: 80px;
+        text-align: center;
+        padding-left: 1em;
+        padding-right: 1em;
+        padding-top: 0.2em;
+        padding-bottom: 0.2em;
+        border: 1px solid #5168CF;
+      }
+      .downloadLine .colMirror {
+        width: 100px; 
+        text-align: center;
+      }
+      .downloadLine .colChangelog {
+        width: 110px;
+      }
+      .downloadLine .colForge {
+        width: 115px;
+      }
+      .downloadLine .colDate {
+        width: 80px;
+        text-align: right;
+        padding-right: 10px;
+      }
+      /* Preview */
+      .downloadLinePreview {
+        background-color: #FFF6E3
+      }
+      /* Main */
+      .downloadLineMain:first-child {
+        background-color: #F0F3FF
+      }
+      .downloadLineMain:first-child .colDownload  A, 
+      .downloadButton A{
+        font-weight: normal;
+        color: white;
+        background-color: #313E7C;
+        border: 1px solid #313E7C;
+      }
+      .downloadLineMain:first-child .colDownload A:hover,
+      .downloadButton A:hover{
+        background-color: #6974A3;
+        transition: .25s;
+      }
+      LI STRONG {
+        line-height: 200%;
+      }
+      .tableDownload {
+        margin: 0 auto; 
+      }
+      .tableDonate TR {
+        height: 35px;
+      }
+      .scaleNearest {  
+        image-rendering:optimizeSpeed;             /* Legal fallback                 */
+        image-rendering:-moz-crisp-edges;          /* Firefox                        */
+        image-rendering:-o-crisp-edges;            /* Opera                          */
+        image-rendering:-webkit-optimize-contrast; /* Chrome (and eventually Safari) */
+        image-rendering:optimize-contrast;         /* CSS3 Proposed                  */
+        -ms-interpolation-mode:nearest-neighbor;   /* IE8+                           */
+        image-rendering:pixelated;                 /* Chrome 41+, Firefox            */
+      }
+      .tableData {
+        border-collapse: collapse;
+      }
+      .tableData th {
+        color: #F0F3FF;
+        background-color: #313E7C;
+        font-weight: normal;
+      }
+      .tableData, .tableData th, .tableData td {
+        border: 0px solid black;
+      }
+      .tableData th, .tableData td {
+        padding-left:10px;
+        padding-right:10px;
+        padding-top:5px;
+        padding-bottom:5px;
+      }
+      .tableDataDis {
+        background-color: #DCDCDC
+      }
+      .tableDataIcon {
+        width: 1.5em;
+        height: 1.5em;
+      }
+      .tableDataCape {
+        max-height: 44px;
+      }
+      .tableDataCentered {
+        text-align: center;
+      }
+      .tableBanner {
+        width: 100%;
+        padding: 8px;
+      }
+      .tableBanner TR {
+        text-align: center;
+        margin: 0.3em;
+      }
+      .tableBanner TD {
+        padding-top: 1em;
+      }
+      .tableBanner IMG {
+        border: 1px solid #f0f0f0;
+      }
+      .tableBanner TD * {
+        margin: 0.3em;
+      }
+      .tableBanners TR TD {
+        padding: 9px;
+        padding-right: 8px;
+      }
+      .tableBanners IMG {
+        border: 1px solid #f0f0f0;
+      }
+      .bannerSelTable {
+        width: 100%;
+      }
+      .bannerSelUser {
+        text-align: right;
+      }
+      .bannerNav {
+        text-align: center;
+      }
+      .bannerNav * {
+        margin: 0.3em;
+      }
+      TD .tableDataEditable {
+        background-color: #FFF6E3;
+        border: 2px solid transparent;
+      }
+      input,
+      select {
+        font-family:'Roboto', arial, helvetica, sans-serif;
+        font-weight: normal;
+        font-style: normal;
+        font-size: medium;
+        padding: 2px;
+      }
+      input[type=submit] {
+        padding-left: 1em;
+        padding-right: 1em;
+        padding-top: 0.2em;
+        padding-bottom: 0.2em;
+      }
+      input[type=checkbox] {
+        transform : scale(1.3);
+      }
+    </style>
+</head>
+  <body>
+    <table class="tableRoot">
+      <tr>
+        <td class="header">
+          <!-- Title -->
+          <span class="headerTitle">
+            <a href="home">OptiFine</a>
+          </span>
+          <!-- Navigation -->
+          <span class="headerNav">
+            <a href="home">Home</a>
+            <a href="downloads">Downloads</a>
+            <a href="donate">Donate</a>
+            <a href="cape">Cape</a>
+            <a href="banners">Banners</a>
+            <a href="login">Login</a>
+            <a href="faq">FAQ</a>
+          </span>
+        </td>
+      </tr>
+      <tr>
+        <td class="content">
+          <!-- Content -->
+<span class="downloads">
+          <script type='text/javascript'>
+            function showSpoiler(elemId, linkId, hideLink)
+            {
+              var elem = document.getElementById(elemId);
+              var link = document.getElementById(linkId);
+              if (elem.style.position == 'absolute')
+              {
+                elem.style.position = 'static';
+                elem.style.visibility = 'visible';
+                elem.style.opacity = '1';
+                link.innerHTML = link.innerHTML.replace("+", "-");
+              }
+              else
+              {
+                elem.style.position = 'absolute';
+                elem.style.visibility = 'hidden';
+                elem.style.opacity = '0';
+                link.innerHTML = link.innerHTML.replace("-", "+");
+              }
+              if(hideLink)
+                link.innerHTML = ("");
+            }
+          </script>
+          
+          <h2>Minecraft 26.2</h2>
+            <!-- Previews -->
+              <a class="spoilerLink" id="link-1687069977" href="javascript:showSpoiler('preview-1687069977', 'link-1687069977');">+ Preview versions</a>
+                <div id="preview-1687069977" style='position: absolute; visibility: hidden; opacity: 0; transition: opacity 0.5s;'>
+                  <table class='downloadTable'>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U K2 pre5</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_26.2_HD_U_K2_pre5.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_26.2_HD_U_K2_pre5.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_26.2_HD_U_K2_pre5.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge N/A</td>
+                        <td class='colDate'>20.10.2026</td>
+                      </tr>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U K2 pre4</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_26.2_HD_U_K2_pre4.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_26.2_HD_U_K2_pre4.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_26.2_HD_U_K2_pre4.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge N/A</td>
+                        <td class='colDate'>16.10.2026</td>
+                      </tr>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U K2 pre3</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_26.2_HD_U_K2_pre3.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_26.2_HD_U_K2_pre3.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_26.2_HD_U_K2_pre3.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge N/A</td>
+                        <td class='colDate'>15.10.2026</td>
+                      </tr>
+                    </table>
+                </div>
+              <!-- Version -->
+              <table class='downloadTable mainTable'>
+                </table>
+              
+              <!-- Old -->
+              <h2>Minecraft 26.1.2</h2>
+            <!-- Previews -->
+              <a class="spoilerLink" id="link391047364" href="javascript:showSpoiler('preview391047364', 'link391047364');">+ Preview versions</a>
+                <div id="preview391047364" style='position: absolute; visibility: hidden; opacity: 0; transition: opacity 0.5s;'>
+                  <table class='downloadTable'>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U K1 pre2</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_26.1.2_HD_U_K1_pre2.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_26.1.2_HD_U_K1_pre2.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_26.1.2_HD_U_K1_pre2.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge N/A</td>
+                        <td class='colDate'>22.06.2026</td>
+                      </tr>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U K1 pre1</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_26.1.2_HD_U_K1_pre1.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_26.1.2_HD_U_K1_pre1.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_26.1.2_HD_U_K1_pre1.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge N/A</td>
+                        <td class='colDate'>09.06.2026</td>
+                      </tr>
+                    </table>
+                </div>
+              <!-- Version -->
+              <table class='downloadTable mainTable'>
+                </table>
+              
+              <!-- Old -->
+              <h2>Minecraft 1.21.11</h2>
+            <!-- Previews -->
+              <!-- Version -->
+              <table class='downloadTable mainTable'>
+                <tr class='downloadLine downloadLineMain'>
+                    <td class='colFile'>OptiFine HD U J9</td>
+                    <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.21.11_HD_U_J9.jar&x=9019">Download</a></td>
+                    <td class='colMirror'><a href="http://optifine.net/adloadx?f=OptiFine_1.21.11_HD_U_J9.jar">(Mirror)</a></td>
+                    <td class='colChangelog'><a href='changelog?f=OptiFine_1.21.11_HD_U_J9.jar'>Changelog</a></td>
+                    <td class='colForge'>Forge 61.0.8</td>
+                    <td class='colDate'>05.02.2026</td>
+                  </tr>
+                </table>
+              
+              <!-- Old -->
+              <a class="spoilerLink" id="link2040727822" href="javascript:showSpoiler('more2040727822', 'link2040727822', 'true');">+ More</a>
+                <div id="more2040727822" style='position: absolute; visibility: hidden; opacity: 0; transition: opacity 0.5s;'>          
+                  <table class='downloadTable'>
+                    <tr class='downloadLine downloadLineMore'>
+                        <td class='colFile'>OptiFine HD U J8</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.21.11_HD_U_J8.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=OptiFine_1.21.11_HD_U_J8.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=OptiFine_1.21.11_HD_U_J8.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge 61.0.7</td>
+                        <td class='colDate'>21.01.2026</td>
+                      </tr>
+                    </table>
+                </div>
+                <br>  
+              <p class="showAll">
+                <a class="showAll" id="link1160824283" href="javascript:showSpoiler('all1160824283', 'link1160824283', 'true');">Show all versions</a>
+              </p>
+              <div id="all1160824283" style='position: absolute; bottom: 100px; visibility: hidden; opacity: 0; transition: opacity 0.5s;'>
+            <h2>Minecraft 1.21.10</h2>
+            <!-- Previews -->
+              <a class="spoilerLink" id="link810225322" href="javascript:showSpoiler('preview810225322', 'link810225322');">+ Preview versions</a>
+                <div id="preview810225322" style='position: absolute; visibility: hidden; opacity: 0; transition: opacity 0.5s;'>
+                  <table class='downloadTable'>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U J7 pre11</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_1.21.10_HD_U_J7_pre11.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_1.21.10_HD_U_J7_pre11.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_1.21.10_HD_U_J7_pre11.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge 60.1.0</td>
+                        <td class='colDate'>03.12.2025</td>
+                      </tr>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U J7 pre10</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_1.21.10_HD_U_J7_pre10.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_1.21.10_HD_U_J7_pre10.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_1.21.10_HD_U_J7_pre10.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge 60.1.0</td>
+                        <td class='colDate'>02.12.2025</td>
+                      </tr>
+                    <tr class='downloadLine downloadLinePreview'>
+                        <td class='colFile'>OptiFine HD U J7 pre9</td>
+                        <td class='colDownload'><a href="http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=preview_OptiFine_1.21.10_HD_U_J7_pre9.jar&x=9019">Download</a></td>
+                        <td class='colMirror'><a href="http://optifine.net/adloadx?f=preview_OptiFine_1.21.10_HD_U_J7_pre9.jar">(Mirror)</a></td>
+                        <td class='colChangelog'><a href='changelog?f=preview_OptiFine_1.21.10_HD_U_J7_pre9.jar'>Changelog</a></td>
+                        <td class='colForge'>Forge 60.1.0</td>
+                        <td class='colDate'>01.12.2025</td>
+                      </tr>
+                    </table>
+                </div>
+              <!-- Version -->
+              <table class='downloadTable mainTable'>
+                </table>
+              
+              <!-- Old -->
+              
+</body></html>

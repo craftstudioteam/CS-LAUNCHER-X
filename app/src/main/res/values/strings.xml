@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">CS Launcher X</string>
+    <string name="channel_install">Installations</string>
+    <string name="channel_record">Recording</string>
+
+  <!-- Home-screen widgets: what the picker says about each one (names match res/xml/widget_*.xml). -->
+  <string name="widget_desc_quick">Play the last instance, with Record, Worlds, Mods and Friends next to it</string>
+  <string name="widget_desc_profile">One instance: play it, see its last run, jump to its files</string>
+  <string name="widget_desc_grid">Your instances - tap one to play it</string>
+  <string name="widget_desc_server">Saved servers and whether they answer right now</string>
+  <string name="widget_desc_download">What the launcher is fetching right now</string>
+  <string name="widget_desc_performance">Frame rate of the running game and the FPS Boost switch</string>
+  <string name="widget_desc_actions">Record, virtual mouse, FPS overlay and Stop, as four big buttons</string>
+  <string name="widget_desc_playtime">How much you played today and this week</string>
+  <string name="widget_desc_skin">The face of your skin, and a shortcut to the skin page</string>
+
+
+  <!-- Home-screen widgets: what the picker says about each one (names match res/xml/widget_*.xml). -->
+
+  <!-- Quick Settings tiles: the label shown in the shade editor and under the tile. -->
+  <string name="tile_play">CS Play</string>
+  <string name="tile_boost">CS FPS Boost</string>
+  <string name="tile_record">CS Record</string>
+  <string name="tile_friends">CS Friends</string>
+  <string name="tile_stop">CS Stop Game</string>
+
+  <!-- Long-press shortcuts on the launcher icon: short label, long label, and what a disabled one says. -->
+  <string name="sc_short_quick_play">Quick Play</string>
+  <string name="sc_long_quick_play">Play the last instance</string>
+  <string name="sc_off_quick_play">Switched off in Settings</string>
+  <string name="sc_short_worlds">Worlds</string>
+  <string name="sc_long_worlds">Open worlds and backups</string>
+  <string name="sc_off_worlds">Create an instance first</string>
+  <string name="sc_short_record">Record</string>
+  <string name="sc_long_record">Start or stop the recording</string>
+  <string name="sc_off_record">Open Minecraft first</string>
+  <string name="sc_short_shortcuts">Shortcuts</string>
+  <string name="sc_long_shortcuts">Choose what works outside the app</string>
+  <string name="sc_off_shortcuts">Open the launcher to set this up</string>
+</resources>

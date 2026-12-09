@@ -1,0 +1,8 @@
+{
+  "name": "csrelay-node-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node hosting-panel wrapper for CS Relay",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" }
+}

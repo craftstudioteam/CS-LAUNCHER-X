@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Long-press shortcuts on the launcher icon (Android 7.1+). These are the four static slots: they exist before the
+  player creates any instance, so a fresh install is already usable from the home screen. Everything that depends on
+  what is actually on this phone - one shortcut per instance - is published dynamically by DynamicShortcuts.
+
+  Every target is the invisible trampoline with a cslauncher:// link, so a shortcut tap goes through exactly the
+  same parse, policy and dispatch as a widget button or a Tasker broadcast.
+-->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="cs_quick_play"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_play"
+        android:shortcutShortLabel="@string/sc_short_quick_play"
+        android:shortcutLongLabel="@string/sc_long_quick_play"
+        android:shortcutDisabledMessage="@string/sc_off_quick_play">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="cslauncher://quick_play"
+            android:targetPackage="pro.cslauncher.x"
+            android:targetClass="pro.cslauncher.app.shortcut.ShortcutActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="cs_worlds"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_world"
+        android:shortcutShortLabel="@string/sc_short_worlds"
+        android:shortcutLongLabel="@string/sc_long_worlds"
+        android:shortcutDisabledMessage="@string/sc_off_worlds">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="cslauncher://open_worlds"
+            android:targetPackage="pro.cslauncher.x"
+            android:targetClass="pro.cslauncher.app.shortcut.ShortcutActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="cs_record"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_record"
+        android:shortcutShortLabel="@string/sc_short_record"
+        android:shortcutLongLabel="@string/sc_long_record"
+        android:shortcutDisabledMessage="@string/sc_off_record">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="cslauncher://toggle_record"
+            android:targetPackage="pro.cslauncher.x"
+            android:targetClass="pro.cslauncher.app.shortcut.ShortcutActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="cs_shortcut_settings"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_settings"
+        android:shortcutShortLabel="@string/sc_short_shortcuts"
+        android:shortcutLongLabel="@string/sc_long_shortcuts"
+        android:shortcutDisabledMessage="@string/sc_off_shortcuts">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="cslauncher://open_shortcuts"
+            android:targetPackage="pro.cslauncher.x"
+            android:targetClass="pro.cslauncher.app.shortcut.ShortcutActivity" />
+    </shortcut>
+</shortcuts>
