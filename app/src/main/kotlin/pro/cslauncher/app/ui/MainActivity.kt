@@ -344,7 +344,7 @@ fun LauncherApp(vm: LauncherViewModel, animatedBackground: Boolean = true, initi
                 .background(Color(0x3B181A22), RoundedCornerShape(16.dp)).border(1.dp, Color(0x30FFFFFF), RoundedCornerShape(16.dp)).padding(horizontal = 4.dp, vertical = 4.dp),
                 horizontalAlignment = Alignment.CenterHorizontally) {
                 androidx.compose.foundation.Image(androidx.compose.ui.res.painterResource(pro.cslauncher.app.R.drawable.cs_logo),
-                    contentDescription = "CS Launcher X", modifier = Modifier.size(36.dp).clip(RoundedCornerShape(7.dp)))
+                    contentDescription = "SC Launcher", modifier = Modifier.size(36.dp).clip(RoundedCornerShape(7.dp)))
                 Spacer(Modifier.height(5.dp))
                 Column(Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState()),
                     verticalArrangement = Arrangement.spacedBy(3.dp)) {

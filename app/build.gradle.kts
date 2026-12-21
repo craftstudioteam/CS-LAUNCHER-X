@@ -16,7 +16,7 @@ val gitCommitCount: Int = runCatching {
 }.getOrDefault(1)
 // Base offset raised to 1020 after resetting past excluded builds 83-95 so updates install cleanly over every earlier APK.
 val appVersionCode: Int = System.getenv("CS_VERSION_CODE")?.toIntOrNull() ?: (2000 + gitCommitCount)
-val appVersionName: String = System.getenv("CS_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "1.0"   // fixed while in development (the owner asked not to bump it); versionCode still rises every build
+val appVersionName: String = System.getenv("CS_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "1.0.0"   // SC Launcher v1.0.0
 
 // The CS host agent jar (built by :hostagent) ships as an asset; the launcher copies it out and starts the game with it.
 evaluationDependsOn(":hostagent")
@@ -49,9 +49,8 @@ android {
         // No provider credentials are embedded in the public source or APK. Users can enter their own keys in Settings.
         buildConfigField("String", "CURSEFORGE_KEY", "\"\"")
         buildConfigField("String", "CONTROLS_API_KEY", "\"\"")
-        // arm64 only: every supported phone is 64-bit ARM, and the CS Engine, Turnip, CSGE, ANGLE and Zink exist only for
-        // arm64. Dropping the 32-bit ARM and x86_64 copies of every native library saves ~25 MB of download.
-        ndk { abiFilters += listOf("arm64-v8a") }
+        // Support both 64-bit (arm64-v8a) and 32-bit (armeabi-v7a) ARM devices.
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
         externalNativeBuild { cmake { arguments += listOf("-DANDROID_STL=none") } }
     }
     externalNativeBuild { cmake { path = file("src/main/cpp/CMakeLists.txt"); version = "3.22.1" } }
