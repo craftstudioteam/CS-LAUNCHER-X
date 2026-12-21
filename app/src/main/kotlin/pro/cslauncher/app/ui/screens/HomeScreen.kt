@@ -613,8 +613,21 @@ private fun rememberAssetImage(fileName: String) = run {
     val ctx = LocalContext.current
     remember(fileName) {
         runCatching {
+            val opts = BitmapFactory.Options().apply {
+                inJustDecodeBounds = true
+            }
+            ctx.assets.open("card_images/$fileName").use { BitmapFactory.decodeStream(it, null, opts) }
+            // Downsample large images to save RAM on low-end / 32-bit devices
+            var sample = 1
+            while (opts.outWidth / sample > 1280 || opts.outHeight / sample > 720) {
+                sample *= 2
+            }
+            val decodeOpts = BitmapFactory.Options().apply {
+                inSampleSize = sample
+                inPreferredConfig = android.graphics.Bitmap.Config.RGB_565
+            }
             ctx.assets.open("card_images/$fileName").use { stream ->
-                BitmapFactory.decodeStream(stream)?.asImageBitmap()
+                BitmapFactory.decodeStream(stream, null, decodeOpts)?.asImageBitmap()
             }
         }.getOrNull()
     }
