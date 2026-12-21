@@ -16,7 +16,7 @@ val gitCommitCount: Int = runCatching {
 }.getOrDefault(1)
 // Base offset raised to 1020 after resetting past excluded builds 83-95 so updates install cleanly over every earlier APK.
 val appVersionCode: Int = System.getenv("CS_VERSION_CODE")?.toIntOrNull() ?: (2000 + gitCommitCount)
-val appVersionName: String = System.getenv("CS_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "1.0"   // fixed while in development (the owner asked not to bump it); versionCode still rises every build
+val appVersionName: String = System.getenv("CS_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "1.0.0"   // SC Launcher v1.0.0
 
 // The CS host agent jar (built by :hostagent) ships as an asset; the launcher copies it out and starts the game with it.
 evaluationDependsOn(":hostagent")
