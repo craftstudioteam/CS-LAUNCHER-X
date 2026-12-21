@@ -4,7 +4,7 @@ name: CS Launcher X build
 # step to the development workflow: the APK is produced only by this workflow.
 on:
   push:
-    branches: [ main ]
+    branches: [ main, sc-launcher-ui ]
   pull_request:
   workflow_dispatch:
     inputs:
